@@ -1,1 +1,3 @@
 npm install react-router-dom
+npm install react-redux
+npm install redux-thunk
