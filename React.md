@@ -5,3 +5,4 @@ Props are the next concept that is important to learn, a prop is basically an at
 
 [Typechecking With PropTypes](https://reactjs.org/docs/typechecking-with-proptypes.html) <br/>
 [React Redux Connect](https://react-redux.js.org/using-react-redux/connect-mapstate)
+[Complete Guide Redux](https://www.valentinog.com/blog/redux/)
