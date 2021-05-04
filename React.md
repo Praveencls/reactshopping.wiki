@@ -1,4 +1,4 @@
-So the idea behind React is firstly to mix JS and HTML and chuck them into a JS file ( or files) , all the Html you will need will be injected into a lonely HTML element, through the ReactDOM.render method which basically says this goes here.
+So the idea behind React is firstly to mix JS and HTML and chuck them into a JS file ( or files) , all the Html you will need will be injected into a lonely HTML element, through the ReactDOM.render method which basically says this goes here. <Br/>
 Props are the next concept that is important to learn, a prop is basically an attribute of a component.
 
 [Typechecking With PropTypes](https://reactjs.org/docs/typechecking-with-proptypes.html) <br/>
