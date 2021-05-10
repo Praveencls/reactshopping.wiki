@@ -8,6 +8,7 @@ npm install uuid<br/>
 npm install @apollo/client graphql<br/>
 npm install apollo-link-rest apollo-link graphql graphql-anywhere qs --save<br/>
 npm i apollo-link-http<br/>
+npm install express --save<br/>
 
 ### [Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
 
