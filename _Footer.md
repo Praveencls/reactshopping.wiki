@@ -3,6 +3,8 @@ npm install react-redux<br/>
 npm install redux-thunk<br/>
 npm install node-sass --save<br/>
 npm install axios<br/>
+npm install @apollo/client graphql<br/>
+npm install apollo-link-rest apollo-link graphql graphql-anywhere qs --save<br/>
 
 ### [Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
 
