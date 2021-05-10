@@ -11,6 +11,7 @@ npm i apollo-link-http<br/>
 npm install express --save<br/>
 npm install express-graphql<br/>
 npm install --save cors<br/>
+npm install nodemon -g<br/>
 
 ### [Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
 
