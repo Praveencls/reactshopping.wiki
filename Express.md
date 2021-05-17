@@ -1,2 +1,3 @@
 What is express?# <br/>
+[How to build a restful API with express.js](https://rapidapi.com/blog/nodejs-express-rest-api-example/?utm_source=google&utm_medium=cpc&utm_campaign=DSA&gclid=CjwKCAjwqIiFBhAHEiwANg9szmh3yigeAGQTgugGtrrWBmBVwVK6q4TjqMslhcLp15QLR-ZOopwW-hoCOwkQAvD_BwE)<br/>
 [How to document an express api with swagger ui and jsdoc](https://dev.to/kabartolo/how-to-document-an-express-api-with-swagger-ui-and-jsdoc-50do)
